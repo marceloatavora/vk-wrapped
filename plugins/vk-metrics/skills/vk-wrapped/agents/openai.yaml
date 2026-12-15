@@ -1,0 +1,5 @@
+interface:
+  display_name: "VK Metrics Wrapped"
+  short_description: "Crie um vídeo do seu negócio com dados do VK Metrics"
+  default_prompt: "Use $vk-wrapped para criar a retrospectiva do meu negócio com o VK Metrics neste ano."
+  brand_color: "#8855EE"

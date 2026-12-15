@@ -1,0 +1,17 @@
+{
+  "name": "vk-metrics-skills",
+  "owner": {
+    "name": "VK Metrics"
+  },
+  "plugins": [
+    {
+      "name": "vk-metrics",
+      "source": "./plugins/vk-metrics",
+      "description": "Crie uma retrospectiva em vídeo com as vendas e os criativos da sua organização.",
+      "version": "5.0.0"
+    }
+  ],
+  "metadata": {
+    "description": "Skills de retrospectiva do VK Metrics"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "marca": "Estúdio Exemplo",
+  "ano": 2026,
+  "inicio": "2026-10-03",
+  "fim": "2026-12-14",
+  "cobertura": "desde_adesao",
+  "adesao": "2026-10-03",
+  "importado": false,
+  "primeira": "2026-10-04T13:25",
+  "fuso": "America/Sao_Paulo",
+  "fonte": "Simulação fictícia",
+  "vendas": 320,
+  "compradores": 287,
+  "centavos": 4128000,
+  "sequencia": 19,
+  "madrugada": 12,
+  "cliques": 17540,
+  "criativos": 26,
+  "paises": [
+    "BRA",
+    "PRT",
+    "USA"
+  ],
+  "recordes": [
+    {
+      "titulo": "Seu melhor dia em receita",
+      "valor": "R$ 3.250",
+      "apoio": "12 de novembro"
+    }
+  ],
+  "comparacoes": {
+    "pagina": {
+      "comparavel": true,
+      "geral": true,
+      "inicio": "2026-11-01",
+      "fim": "2026-11-30",
+      "conta": 5.2,
+      "mediana": 4.3,
+      "nota": "Compras do pixel por visualizações da página, venda direta geral. Mediana de contas semelhantes."
+    }
+  },
+  "nota": "Simulação com dados fictícios. Vendas novas sem renovações. Compradores por e-mail único.",
+  "moedas": [
+    "BRL"
+  ]
+}
