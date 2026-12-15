@@ -35,8 +35,7 @@ def plan(d):
   check(lo<=t.date()<=hi,'Venda fora do período')
   if scope=='recorte':q='Qual foi a primeira venda|nesse período?'
   elif d.get('importado'):q=f'Você lembra da sua|primeira venda de {y}?' if scope=='ano' else 'Qual foi a primeira venda|nesse período?'
-  else:q=f'Você lembra da sua|primeira venda em {y}|com o VK Metrics?'
-  if pago:q=q.replace('primeira venda','primeira venda paga')
+  else:q=f'Você lembra da sua|primeira venda usando|o VK Metrics em {y}?'
   add(name,q,'A gente lembra.',4)
   add('Sua primeira venda paga' if pago else 'A primeira venda do período' if scope=='recorte' or d.get('importado') else 'Olha a hora em que ela chegou.',t.strftime('%Hh%M'),data(t)+f' de {y}')
  else:add(name,f'Seu negócio em {y}|com o VK Metrics','Uma história em números.',4)
@@ -141,8 +140,8 @@ def render(scenes,root,out,tmp):
   if i==0 or i==len(scenes)-1:
    txt(520,title.upper(),36,purple)
    lines=v.split('|')
-   if len(lines)==3 and lines[2]=='com o VK Metrics?':
-    lines=['Você lembra da','sua primeira venda',('paga em ' if 'paga' in lines[1] else 'em ')+lines[1][-4:]+' com o','VK Metrics?']
+   if len(lines)==3 and lines[2].startswith('o VK Metrics em '):
+    lines=['Você lembra da','sua primeira venda','usando o VK Metrics',lines[2][13:]]
    for j,line in enumerate(lines):
     layer();txt(873+(j-(len(lines)-1)/2)*125,line,126)
    layer();pen.rectangle((74,1160,970,1164),purple)

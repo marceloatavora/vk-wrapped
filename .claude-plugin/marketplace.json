@@ -8,7 +8,7 @@
       "name": "vk-metrics",
       "source": "./plugins/vk-metrics",
       "description": "Crie uma retrospectiva em vídeo com as vendas e os criativos da sua organização.",
-      "version": "5.0.0"
+      "version": "5.0.1"
     }
   ],
   "metadata": {

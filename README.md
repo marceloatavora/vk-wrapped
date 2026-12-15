@@ -18,9 +18,13 @@ Se sua conta tiver **Plugins → Habilidades**, escolha **Adicionar habilidade �
 
 ## Pedido de exemplo
 
-> Use a skill vk-wrapped e o MCP do VK Metrics para criar a retrospectiva de 2026 da minha organização. Entregue o vídeo, a capa e a legenda. Não publique nada.
+> Use a skill vk-wrapped e o MCP do VK Metrics para criar a retrospectiva de 2026 da minha organização. Pode baixar os vídeos dos meus anúncios para colocar no vídeo. Entregue o vídeo, a capa e a legenda. Não publique nada.
 
 Se você tiver mais de uma organização, inclua o nome no pedido.
+
+## Para seus anúncios aparecerem no vídeo
+
+Prefira usar no computador, pela aba Code do aplicativo do Claude ou pelo Claude Code, e autorize o download dos vídeos quando for pedido. No Claude pela web, a rede costuma bloquear a Meta e o Instagram. Nesse caso, libere `fbcdn.net` e `instagram.com` em Configurações → Capacidades, se a sua conta permitir. Sem esse acesso, o vídeo sai sem os anúncios.
 
 ## Instalação opcional no Claude Code
 
